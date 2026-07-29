@@ -1,5 +1,0 @@
-# Kept out of the deployed asset bundle — repo metadata, not site content.
-wrangler.jsonc
-.assetsignore
-.gitignore
-README.md
