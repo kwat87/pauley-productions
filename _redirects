@@ -1,0 +1,16 @@
+# Cloudflare Pages redirects for pauleyproductions.com
+#
+# Ported from the WordPress Redirection plugin (5 enabled rules at migration time,
+# 2026-07-29). These are live SEO redirects — dropping them would 404 URLs that
+# other sites and search engines still point at.
+/faq/                                         /about-us/                           301
+/packages/                                    /services/                           301
+/pricing/                                     /services/                           301
+/the-launch-2016-at-michiana-christian-camp/  /mcc-launch-2016/                    301
+/amanda-christo%E2%80%A6highlight-reel/       /amanda-christopher-highlight-reel/  301
+
+# Retired with Visual Form Builder. These pages were never linked from the site
+# (they were shared directly with clients), so they are absent from the export —
+# but old direct links exist in client emails. Send them home rather than 404.
+/contract/       /  301
+/questionnaire/  /  301
